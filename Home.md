@@ -6,3 +6,6 @@ This wiki goes through the different steps that I will do in order to keep a tra
     - Python 3.6.9 compiling
     - Django installation
     - Django basic app
+2. **Controling the servo**
+    - What?
+    - How?
